@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/captura.png" alt="Página de Will you be my Valentine, con los botones Yes y No" width="100%" />
+
+</div>
+
 # Will You Be My Valentine? 💌
 
 This project is designed to be an interactive webpage to ask someone to be your Valentine. Please use this code as inspiration and avoid simply copying it without understanding or giving credit.
